@@ -8,7 +8,7 @@ Si gioca da soli con la storia o insieme agli amici in rete, su **PC, iPhone e A
 
 > Umorismo per adulti: ci sono linguaggio volgare, violenza e droghe, sempre in chiave di parodia.
 
-**[Scarica l'ultima versione](../../releases/latest)** · [Tutte le versioni](../../releases) · [Aggiornamenti giorno per giorno](#aggiornamenti)
+**[Scarica l'ultima versione](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/latest)** · [Tutte le versioni](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases) · [Aggiornamenti giorno per giorno](#aggiornamenti)
 
 | | |
 |---|---|
@@ -60,7 +60,7 @@ Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre tocc
 
 ## Aggiornamenti
 
-### 20 dicembre 2026 · [versione 1.2](../../releases/tag/v1.2)
+### 20 dicembre 2026 · [versione 1.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.2)
 - Corretti panchine, sedie e ombrelloni bianchi e gli aloni luminosi che si vedevano su iPhone (da confermare sul telefono).
 - Nuove versioni per PC e iPhone.
 
@@ -73,7 +73,7 @@ Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre tocc
 - Accovacciamento e scivolata, visuale in auto stabile, mira e sparo da telefono sistemati.
 - Riviste le cutscene di Borghetto e Track; il gioco è più fluido.
 
-### 18 dicembre 2026 · [versione 1.1](../../releases/tag/v1.1)
+### 18 dicembre 2026 · [versione 1.1](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.1)
 - **Armi nuove e realistiche**, con animazioni di ricarica e suoni.
 - Passanti con animazioni migliori, che non si incastrano più nei muri.
 - **Online con lo stesso mondo per tutti**: stessi passanti, stesso traffico, stessi incidenti.
@@ -83,14 +83,14 @@ Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre tocc
 ### 15 dicembre 2026
 - Palazzi rifatti in tutte e due le zone, con finestre diverse e colori vari.
 
-### 13 dicembre 2026 · [versione 1.0](../../releases/tag/v1.0)
+### 13 dicembre 2026 · [versione 1.0](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.0)
 - **Il gioco esce dalla beta.**
 - Missione di **Borghetto** e missione **Track** con la villa del Conte (Track è arrivata dopo le build 1.0).
 - Diversi tipi di auto, **moto** e due concessionarie nella Zona Italmark.
 - Online con missioni, lavori in coop e servizi dal telefono.
 - Primo trailer.
 
-### 12 dicembre 2026 · [beta 0.2](../../releases/tag/v0.2-beta)
+### 12 dicembre 2026 · [beta 0.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v0.2-beta)
 - **Multiplayer in rete locale**, tra iPhone e Android.
 - Missione **"Schei"** all'Italmark.
 - Comandi di guida per telefono, 40 battute riscritte, pannello missioni più pulito.
@@ -103,7 +103,7 @@ Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre tocc
 - Nuova **Zona Italmark**, auto guidabili e traffico.
 - Nuovi svapo e guardaroba sistemato.
 
-### 5 dicembre 2026 · [beta 0.1](../../releases/tag/v0.1-beta)
+### 5 dicembre 2026 · [beta 0.1](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v0.1-beta)
 - Prime versioni per Windows e telefono con le nuove animazioni di camminata, corsa, salto e pugno.
 - Chiesa, gelateria e negozi di tortellini; giorno e notte.
 - Missione del **Vault 27**, rapine e personaggi che reagiscono ai colpi.
