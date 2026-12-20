@@ -6,6 +6,10 @@ Un open world ironico ambientato a **Valeggio sul Mincio**: la piazza, i negozi 
 
 Si gioca da soli con la storia o insieme agli amici in rete, su **PC, iPhone e Android**.
 
+[![Guarda il trailer](immagini/trailer.jpg)](trailer.mp4)
+
+**[Guarda il trailer](trailer.mp4)** · [in alta qualità (1080p)](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/download/v1.2/trailer.mp4)
+
 > Umorismo per adulti: ci sono linguaggio volgare, violenza e droghe, sempre in chiave di parodia.
 
 **[Scarica l'ultima versione](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/latest)** · [Tutte le versioni](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases) · [Aggiornamenti giorno per giorno](#aggiornamenti)
@@ -63,6 +67,7 @@ Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre tocc
 ### 20 dicembre 2026 · [versione 1.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.2)
 - Corretti panchine, sedie e ombrelloni bianchi e gli aloni luminosi che si vedevano su iPhone (da confermare sul telefono).
 - Nuove versioni per PC e iPhone.
+- **Nuovo trailer**, girato tutto dentro al gioco.
 
 ### 19 dicembre 2026
 - **Nove auto realistiche**, con cruscotto e volante in prima persona, anche nel traffico, nelle concessionarie e online.
