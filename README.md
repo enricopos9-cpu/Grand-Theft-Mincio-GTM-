@@ -4,11 +4,11 @@
 
 Un open world ironico ambientato a **Valeggio sul Mincio**: la piazza, i negozi e le vie sono quelli veri, la storia molto meno. I protagonisti sono ispirati al mio gruppo di amici e quello che combinano è volutamente assurdo. Se sei di Valeggio, parecchi posti li riconosci.
 
-Si gioca da soli con la storia o insieme agli amici in rete, su **PC, iPhone e Android**.
+Si gioca da soli con la storia o insieme agli amici in rete, su **PC, Mac, iPhone e Android**.
 
-https://github.com/user-attachments/assets/2066eff4-5f98-47da-8453-2c2d163c1c0f
+https://github.com/user-attachments/assets/f67a1211-ba84-4b52-9a58-006f5c9c901d
 
-[Trailer in alta qualità (1080p)](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/download/v1.2/trailer.mp4)
+[Trailer in alta qualità (1080p)](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/download/v1.3/trailer.mp4)
 
 > Umorismo per adulti: ci sono linguaggio volgare, violenza e droghe, sempre in chiave di parodia.
 
@@ -35,13 +35,14 @@ https://github.com/user-attachments/assets/2066eff4-5f98-47da-8453-2c2d163c1c0f
 | Dove | Come |
 |---|---|
 | **Windows** | Scarica lo zip, estrai tutta la cartella e apri `GrandTheftMincio.exe`. |
+| **Mac** | Scarica lo zip per Mac, estrai e trascina `GrandTheftMincio` in Applicazioni. La prima volta: tasto destro sull'app → **Apri**. Se dice che è danneggiata o non si apre, apri il Terminale e incolla `xattr -cr /Applications/GrandTheftMincio.app && codesign --force --deep -s - /Applications/GrandTheftMincio.app`. Va su Mac Intel e Apple Silicon, macOS 12 o più. |
 | **iPhone** (iOS 15 o più) | Installa il file `.ipa` con Sideloadly. Con un Apple ID gratuito va reinstallato ogni 7 giorni. |
 | **Android** | Scarica il file `.apk` e aprilo dal telefono. Per ora è fermo alla 1.0. |
 
 ### Giocare online
 
 1. Tutti devono avere **la stessa versione** del gioco.
-2. Collegatevi alla stessa Wi-Fi, oppure alla stessa rete Radmin VPN se siete lontani (da PC).
+2. Collegatevi alla stessa Wi-Fi, oppure alla **stanza online** (indirizzo e codice ve li dà chi ha acceso il server), oppure alla stessa rete Radmin VPN.
 3. Dal menu: **Multiplayer**. Uno ospita, gli altri entrano.
 4. Su iPhone accettate il permesso "rete locale", altrimenti le partite non si vedono.
 
@@ -63,6 +64,15 @@ https://github.com/user-attachments/assets/2066eff4-5f98-47da-8453-2c2d163c1c0f
 Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre toccando la minimappa. L'elenco completo è nel gioco, in Impostazioni.
 
 ## Aggiornamenti
+
+### 21 dicembre 2026 · [versione 1.3](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.3)
+- **Prima versione per Mac.**
+- **Stanza online sempre accesa**: si entra con indirizzo e codice anche da lontano, senza stare sulla stessa Wi-Fi. Se chi ha il mondo esce, passa a un altro senza perdere niente.
+- **Cutscene rifatte** "come preregistrate": non si rompono più se arrivi in auto o in moto.
+- Nelle missioni i compagni **salgono in auto con te**; su bici e moto ne sale uno e l'altro ti segue.
+- Postura sulla moto sistemata, anche per i passanti.
+- Sistemati Montre nell'ultima missione, le frasi delle guardie dei Castioni e la God mode del menu sviluppatore.
+- **Trailer rifatto** con i protagonisti.
 
 ### 20 dicembre 2026 · [versione 1.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.2)
 - Corretti panchine, sedie e ombrelloni bianchi e gli aloni luminosi che si vedevano su iPhone (da confermare sul telefono).
