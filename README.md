@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/37b9a954-e1fe-4a4a-b743-7829f580089d
 | **Windows** | Scarica lo zip, estrai tutta la cartella e apri `GrandTheftMincio.exe`. |
 | **Mac** | Scarica lo zip per Mac, estrai e trascina `GrandTheftMincio` in Applicazioni. La prima volta: tasto destro sull'app → **Apri**. Se dice che è danneggiata o non si apre, apri il Terminale e incolla `xattr -cr /Applications/GrandTheftMincio.app && codesign --force --deep -s - /Applications/GrandTheftMincio.app`. Va su Mac Intel e Apple Silicon, macOS 12 o più. |
 | **iPhone** (iOS 15 o più) | Installa il file `.ipa` con Sideloadly. Con un Apple ID gratuito va reinstallato ogni 7 giorni. |
-| **Android** | Scarica il file `.apk` e aprilo dal telefono. Per ora è fermo alla 1.0. |
+| **Android** | Scarica il file `.apk` e aprilo dal telefono. |
 
 ### Giocare online
 
