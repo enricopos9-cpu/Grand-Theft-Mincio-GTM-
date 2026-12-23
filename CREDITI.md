@@ -1,0 +1,259 @@
+# Crediti della merce nei negozi
+
+Modelli 3D da Sketchfab, licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), alleggeriti e adattati per il gioco.
+
+- [#3DST6 Tarte au citron meringuée](https://sketchfab.com/3d-models/e20c3851d52c4261891b692a1dfc18c6), Maurice Svay
+- [(Game Ready Free) Bread Loaf / Буханка хлеба](https://sketchfab.com/3d-models/daf4801f72ae4f9eba9c338afbbb2926), Igrodev CG
+- [1](https://sketchfab.com/3d-models/8ed403bae1394c62abcacf2a524d6ab3), eyes360vr
+- [11th — MEAT (week 2: Food & Treats)](https://sketchfab.com/3d-models/a354973dd4104388ad28d4c0da7c2f2b), Kostroman
+- [350ml 1](https://sketchfab.com/3d-models/af37576ba7874147b3dfa5de5f94e35f), eyes360vr
+- [3D Router](https://sketchfab.com/3d-models/fc90c018647c4fd1a3a9f62559bf67f0), Grand Dog Studio
+- [3December2020 | Ice Cream](https://sketchfab.com/3d-models/cc5e3d70ebba4215890504ea311252ba), tasha.kosaykina
+- [60706118](https://sketchfab.com/3d-models/d398339a6b1f44acbc0cc4edaaa2525b), shinie
+- [A Cupcake with M&M's on top](https://sketchfab.com/3d-models/914eb8ffafc04db48f45da88093e0a68), Segrei Vas
+- [A slice of pizza](https://sketchfab.com/3d-models/2ee2003561cd42789f6346ed1b65b2ef), Aaron XR Dev
+- [ACE](https://sketchfab.com/3d-models/79e0499328ca420783c8c98695732930), rivpe69
+- [ATOM Shopping Handbag](https://sketchfab.com/3d-models/4bedaea868b84e33a8b6b7ddecfbb51d), ATOM
+- [Acoustic Guitar (FREE)](https://sketchfab.com/3d-models/cc738f7712ff4a1cb39704f634521444), Brandon Westlake
+- [Adidas Hoodie](https://sketchfab.com/3d-models/e4c89a5628db4c7abadbd18bb407a2a8), Garrett Marshall Art
+- [Aliens and Herons - Sitting Nude - Sculpture](https://sketchfab.com/3d-models/5700b45309a04d1f93de859bf44da6b0), 3dhdscan
+- [Animated Low poly Fish](https://sketchfab.com/3d-models/64adc2e5a4be471e8279532b9610c878), Atlas
+- [Antique Diamond Engagement Ring](https://sketchfab.com/3d-models/052e699d724243cd98f76efcf847b39a), muratgt
+- [Ash Basket](https://sketchfab.com/3d-models/474e014d7843408189fec04a0d71c6a3), Grand Rapids Public Museum
+- [Aviator sunglasses](https://sketchfab.com/3d-models/00d1cb5aa82745228a3b764c97f867de), Kimppo
+- [Bag B_Baked](https://sketchfab.com/3d-models/3513ae49853d48609fdf8b26020d3c4f), P.Thomson
+- [Baileys Irish Cream](https://sketchfab.com/3d-models/04d9964b9fb04da7b77f05ad997efe1a), scrampunk
+- [Baked ham (lowpoly)](https://sketchfab.com/3d-models/afe78859d8444319a2984a000866f659), Zuckergelee
+- [Banana Skin in Substance Painter](https://sketchfab.com/3d-models/b0d1aa58ef3a442e929363e8422641c7), 8N Films Official
+- [Barrel](https://sketchfab.com/3d-models/341eecd25e7f4914a6d321e71e5629af), Maria Stashko
+- [Barril Viejo](https://sketchfab.com/3d-models/f11413f39ae34684ac6ecbbbed58621c), pablosanco
+- [Battery](https://sketchfab.com/3d-models/07ad5f34a2c349a0bd1dc1bd46cb8424), Helsingr
+- [Battery](https://sketchfab.com/3d-models/c0b77d47832a452aad1d59e9190d3142), Multipainkiller Studio
+- [Belt](https://sketchfab.com/3d-models/3cf4f4f0d1704140aed771ee91489da0), oscarherry3d
+- [Birkenstock Arizona sandal](https://sketchfab.com/3d-models/eb8b6ec93ad4479c929d6d355b41680c), alban
+- [Bleach Bottle](https://sketchfab.com/3d-models/522de1d948004544b07cd36a078f49a6), Pancrudo14
+- [Blue Jeans Pants](https://sketchfab.com/3d-models/6fe45842b1924f6fbf9e8bb021c034c6), Sirenko
+- [Bombay sapphire](https://sketchfab.com/3d-models/c892e540ba3f40c3aaf7834240325698), olofunot
+- [Bottle A](https://sketchfab.com/3d-models/a25540fc03ba400faf012d4f68b7ba41), Francesco Coldesina
+- [Bottle of "Brazilian Rum" - J. Haberfeld Factory](https://sketchfab.com/3d-models/f755e3f9e9e64c8db5ba49b0c821bf36), Virtual Museums of Małopolska
+- [Bottle wine](https://sketchfab.com/3d-models/c63510b103fc4954ad36a84d7e26e7ec), DRSJir
+- [Bought Bread](https://sketchfab.com/3d-models/f7848ac0804d461f9493a87b412bc011), Kenko_Art
+- [Bracelet](https://sketchfab.com/3d-models/f2c677828cde4cafa084f4b64f562f74), 19127949
+- [Bread Scan](https://sketchfab.com/3d-models/f5ac20ab3a984cc2a5a9e4ee72567bd1), therendercode
+- [Broccoli](https://sketchfab.com/3d-models/0fb58ca488b64298ab8af6f0372e66b9), Meerschaum Digital
+- [Built-in oven](https://sketchfab.com/3d-models/50be70931dcb4a838b906382233a28f1), 3DDomino
+- [Burger King Paper Bag](https://sketchfab.com/3d-models/d6814ce433f64d0da49f4a8b1ca3bb00), RPSebb
+- [Buttercroissant](https://sketchfab.com/3d-models/d6892307f73d4959ba36def29430389e), svnfbgr
+- [CPMP rose ornament b](https://sketchfab.com/3d-models/366878b31b014e00ac598757a6499891), AI_MAINZ
+- [Cabbage](https://sketchfab.com/3d-models/654306fc3ae344c7b9e7a9a40faca45b), Meerschaum Digital
+- [Cabbage](https://sketchfab.com/3d-models/a2ce58a7c4a64a42bfb13af2350d18db), Yu
+- [Cake #6 - Maison Alyzée](https://sketchfab.com/3d-models/b68ca06a1edb4edaae1978fda36c6aa4), Emm (Scenario)
+- [Cake](https://sketchfab.com/3d-models/6deef5759c5449f9ae2bd86d56ebff6d), finippa
+- [Cake with Cherry](https://sketchfab.com/3d-models/353d9e6667a042b5b086302f1309ce8a), brysew
+- [Camera Zorki - 4](https://sketchfab.com/3d-models/62829a25b4634d63a2ba2b0220335b3e), Dmitry Siromaha
+- [Candy-covered cake draft](https://sketchfab.com/3d-models/170683a4e5c54b0e9e202064fb53f52a), Rixael
+- [Canned stew from USSR](https://sketchfab.com/3d-models/5a518840fd9e48cebfeae70a17021c93), mafroz
+- [Carrot](https://sketchfab.com/3d-models/326640737f324e3a9c68fc23ffee4993), SuperMopsek
+- [Cherry Pie - #3December2020 Day8](https://sketchfab.com/3d-models/37e00109d5b04b859f7116742a9c3955), LordDiego
+- [Chocolate Cake](https://sketchfab.com/3d-models/10e171454c1148be96e684fcf3b48d3b), 3DMish
+- [Cin Roll Low Res](https://sketchfab.com/3d-models/63d06c6cf5c041cd85bf710245440b29), Francesco Coldesina
+- [Coffee Cup](https://sketchfab.com/3d-models/992750b0df674378989fa915b0688ce1), AHMED KCHIKICH
+- [Coffee Syrup](https://sketchfab.com/3d-models/e317dd0031794072a86e1e9fb7fb0f3d), oparaskos
+- [Common Projects Achilles Low](https://sketchfab.com/3d-models/5d7cb3916c074068aa8b69e8225583bf), alban
+- [Computer case](https://sketchfab.com/3d-models/3cb0c95b955747aea22476264eecf390), Simon Pasi
+- [Country style chair](https://sketchfab.com/3d-models/d601c2907f114376bf9826272d686e81), gerardusnl0
+- [Creative Commons Cap](https://sketchfab.com/3d-models/866ae6c021b84a579ea0b5015a2c7b2d), ra_fuq
+- [Creative Commons Sandals](https://sketchfab.com/3d-models/af3c587256c146baa928c71ffe9eff77), ra_fuq
+- [Cup & Saucer](https://sketchfab.com/3d-models/49d0b382def54ff1b544cc6293ea1b22), Enshin
+- [Cup](https://sketchfab.com/3d-models/12652c6e0aaf44dda32aab816f433baf), Prographer
+- [Day 4 - Fruitcake](https://sketchfab.com/3d-models/f058995dd57c445a8e50030702a8dbc6), Lilly!
+- [Demo botella](https://sketchfab.com/3d-models/10f1047b46e345088f0823dca575e749), JimmySan
+- [Designer Guitar](https://sketchfab.com/3d-models/d45111cbe4d84c9bbf37784bc140dca3), Raphael Escamilla
+- [Diet Soda](https://sketchfab.com/3d-models/fdc6b2fd40974708a07f1717a433e7c1), Blender3D
+- [Digital Wristwatch](https://sketchfab.com/3d-models/63e67b020cd349e89c3a506a513c1108), HippoStance
+- [Dipper's cap](https://sketchfab.com/3d-models/6b247c088f034d09908d4ee78c39dd18), Nick Pekarsky
+- [Dish](https://sketchfab.com/3d-models/ffbc1f59a2e94267a286d460f948632c), bogdanzloy20280
+- [Dish Detergent](https://sketchfab.com/3d-models/68a23aa70dc84a9a8d27f902a9b3b5e4), sirfizx
+- [Djembe ( African Instrument )](https://sketchfab.com/3d-models/c05369adb63b41968de1cb242c22e51d), tykrastagames
+- [Donut free](https://sketchfab.com/3d-models/4bf732a8ff1a41539b2a37ed3056fc04), nunommf
+- [Dried_Meat](https://sketchfab.com/3d-models/d8fea9a160664a17baef5f544b35e758), carlos.moreno.g
+- [Drum Kit](https://sketchfab.com/3d-models/99218427e7a2424ea8afc9b8c668a5c7), Serg.Morgun
+- [Dusty Piano](https://sketchfab.com/3d-models/fe58e81e5fa940319e79796e23053182), Vincent074
+- [Dusty old piano](https://sketchfab.com/3d-models/abdb095ac525489a92236227f72631c4), Fredrik Johansen
+- [EMP (WISEL) 3V](https://sketchfab.com/3d-models/f63daf968be34047bc513feb756b5828), Cyformstudio
+- [East Kent Local Militia Bass Drum](https://sketchfab.com/3d-models/acc19a79473b4e15a4875f583fb12762), artfletch
+- [Eataly steak scanned with iPhone 12 lidar](https://sketchfab.com/3d-models/9753fcce430a463aa463240cea633d99), alban
+- [Eggplant - Material Study](https://sketchfab.com/3d-models/5d35a6a8e39b4c0a89b53be0bfb57ecb), buttr_toes
+- [Fancy Eclair](https://sketchfab.com/3d-models/309600e4f0094a0b97f9c09075704651), DeniseFelix
+- [Felonous Fedora](https://sketchfab.com/3d-models/422ffd55bef44db8831c41dca9091a49), Jacob Ragsdale
+- [Fire Hydrant](https://sketchfab.com/3d-models/d012d05e8bca49928a2944e043d93fb7), TraianDumbrava
+- [Flower](https://sketchfab.com/3d-models/4ae706aa53c043fa8261ebf40f580303), KJ
+- [Flower](https://sketchfab.com/3d-models/c1338e44401949c1be64e6668d38c100), phanh
+- [FlowerVase](https://sketchfab.com/3d-models/dd034b35949f4d0182b576565e54b52b), Pooja_Maurya
+- [Free to download handpainted stylized cupcake](https://sketchfab.com/3d-models/35d7f5a5bec54e8fa1002db547ed060f), Scritta
+- [Game Ready Soap Pump Bottle Low Poly](https://sketchfab.com/3d-models/544df22f823244fcb64fbbb4436a1d51), FunFant
+- [Game Res US Army Jacket](https://sketchfab.com/3d-models/5645433aa729429f9b60aa33bb921bdd), brand_onart
+- [Game asset - Planktomania - Krill](https://sketchfab.com/3d-models/f8a4d1ba05bc46ccaf32ed6cd7e40ce9), yannoch
+- [Garlic (Game Ready / 2K PBR)](https://sketchfab.com/3d-models/65c61cd8b9be4d7eb66c201833cb7765), Meerschaum Digital
+- [Gas Oven](https://sketchfab.com/3d-models/8cc35c739c834b27b72d4761578dca3e), Francesco Coldesina
+- [Geranium Game Asset](https://sketchfab.com/3d-models/8dd8f987f9d64dc3a6f17d9e880d0563), wilsonghm99
+- [Glazed donut_simple model](https://sketchfab.com/3d-models/0bc473ee934f44c6bd124717cdf58c93), JoelHdez
+- [Globe](https://sketchfab.com/3d-models/f219f29dbd7f4b28be84c92e5c9507e6), Lassi Kaukonen
+- [Golden Hearth](https://sketchfab.com/3d-models/f8e67bafae6f4f38a45619edf080b8c8), AnotherFiction
+- [Goldfish/ crucian carp](https://sketchfab.com/3d-models/d68d50e2a5e54ec8ac8634ada064417d), Usagijin
+- [Grapes - Low Poly](https://sketchfab.com/3d-models/e376f374aabc4a468f033ad78c3eab14), calebcram
+- [Gray Sweater - Isaack](https://sketchfab.com/3d-models/9feda98dc9b6497db8332ff46d0b5c44), Tacko The 3D Guy
+- [Gucci Purse](https://sketchfab.com/3d-models/1f6ee73edf1b4dbe9ceb40daae3951fc), Ziaraallman_3D
+- [Guitar](https://sketchfab.com/3d-models/a44930f9c14544a6ae6967d5544417e8), Ivan Dnistrian
+- [Guitar Amp](https://sketchfab.com/3d-models/a24bb621d3cd4ec8890b8e8dca9f2c15), futaba@blender
+- [Hand Painted: Pineapple Combat Grenade](https://sketchfab.com/3d-models/dfb17841ab1e444080382faba3930efd), DeCloud
+- [Headphones](https://sketchfab.com/3d-models/60d3cb0210bf4c2e9c802cf35122116f), LikeTea
+- [Headphones](https://sketchfab.com/3d-models/ef7799bcdba043238c4deef9d2832730), Ren
+- [Headphones Skullcandy Crusher Wireless](https://sketchfab.com/3d-models/4e902017e4624547b440da0a6658a689), Ankledot
+- [Holidays in the fridge - Mr. Green Pepper](https://sketchfab.com/3d-models/8e689f15a8be4af1806c8165c6f0940b), svnfbgr
+- [House Props : Fridge](https://sketchfab.com/3d-models/2fdaa56bbd85404cb4206dcaedc16658), Whitend
+- [Hydrangea](https://sketchfab.com/3d-models/d2213888b4974bd8a58a8c82e70a79db), hui.an.michelle.li
+- [HyperX Alloy FPS Pro Keyboard](https://sketchfab.com/3d-models/8b6502af6db24c9699b5f2a2f8ef98fc), asd123a
+- [ICECREAM](https://sketchfab.com/3d-models/8d283399dde7478f8aa977b48a427c36), gelmi.com.br
+- [Indian Towel Basket](https://sketchfab.com/3d-models/7ec228e046b84b89bf1edd74598e55b8), Veufx Studio
+- [Industrial Stool](https://sketchfab.com/3d-models/aaeebbd60366461d98bdd275508788fb), alexworkflows
+- [Industrial Toolbox](https://sketchfab.com/3d-models/5037b5bea4bf4bd7bf53d581d478bd90), LuddePudde
+- [Invicta Watch](https://sketchfab.com/3d-models/76347eb0081744ef9b46dafb8ebd3d96), Víctor Hernández
+- [JARDÍN LOW POLY](https://sketchfab.com/3d-models/96dc535c87b342499cf9a542881d2103), Vic dibuja
+- [Jiggly Watermelon Jello](https://sketchfab.com/3d-models/c15e41a62b46487fa6dcc67af7f7acee), Ari Crow
+- [Kaiserbroodje](https://sketchfab.com/3d-models/ddfbadbed0db451c84185fa37c1d5e97), justarjxn
+- [Keyboard - Classic IBM Design](https://sketchfab.com/3d-models/a2b56b6bebfa4388a349eba131572a6f), Matthew
+- [Large Vase](https://sketchfab.com/3d-models/7370199a9ce64332ad9f76a0e14273ca), Gonçalo Miranda
+- [Larger Resource Box](https://sketchfab.com/3d-models/2c78d406b2a5426d975f0351f9759712), Erroratten
+- [Laundry Basket](https://sketchfab.com/3d-models/b6aa6e7f91d545f3bb5d4027a83e2da1), fatihmcnn
+- [Leather Jacket 2](https://sketchfab.com/3d-models/d45c39547a9846a9a54840faee0f8990), Matthew.J.Garcia
+- [Lemon](https://sketchfab.com/3d-models/ac3b7ab28bae4782841457e6ea6f957c), Yu
+- [Loaf of Bread Scan](https://sketchfab.com/3d-models/af71d7fe4b87409f8d9b81452fcb9847), Max Funkner
+- [Low Poly Apple Game Ready](https://sketchfab.com/3d-models/0176be079c2449e7aaebfb652910a854), Arthur.Zim
+- [Low Poly Boot](https://sketchfab.com/3d-models/21b2513827744464b8d18083042380b5), Sergey Egelsky
+- [Lowpoly Mouse](https://sketchfab.com/3d-models/e0bc8c1d5c8f4be0af37ea852d42d6d9), khanhnguyen1189
+- [Lowpoly pear](https://sketchfab.com/3d-models/618ad10c9f414e9d805e36fd514011e1), Zacxophone
+- [Marshall Guitar Amp](https://sketchfab.com/3d-models/cd52e1b5299a40968f44c209899b4597), D3
+- [Meat](https://sketchfab.com/3d-models/fdcbd368e9454f559364a4ee794453a9), Coffeek
+- [Meat raw Rib  game ready model](https://sketchfab.com/3d-models/7239ceff0bbf4510afe08656553978e0), KIMMEN_AWIP
+- [Medieval stool](https://sketchfab.com/3d-models/5a8b5bdf2dba4adf99c37e630167794d), Chellew
+- [Medikit](https://sketchfab.com/3d-models/8cc779fba519474c877920777c5c7093), Spellkaze
+- [Medkit](https://sketchfab.com/3d-models/e5bbfa708fce411fb6ffbd18d50c971f), Brandon Baldwin
+- [Mesh Hole Hoodie](https://sketchfab.com/3d-models/dac833fdcf8d4c53946a3dad575d2c3d), Ziaraallman_3D
+- [Metal Tool Chest](https://sketchfab.com/3d-models/c372447be4d442d99ac0efff37f695e1), TheoClarke
+- [Milk test](https://sketchfab.com/3d-models/4f8003c35c13451eaf176ba3e44de20b), eyes360vr
+- [MoccaMaster Coffee Machine (Rigged | Low Poly)](https://sketchfab.com/3d-models/ace7c1d271a3434b851bd55c298cc23d), Rookstun
+- [NEW OBJ](https://sketchfab.com/3d-models/b63575aa9d3441ac8992a4a8fc5f0917), kwong.x
+- [No name Winebottle](https://sketchfab.com/3d-models/283e03dfc7cb4e48b9e0d7c3664052e0), laanita
+- [Octopus Mangovity](https://sketchfab.com/3d-models/87d113580b924b9ba67fb6695f8b45ce), matez99
+- [Old Bicycle](https://sketchfab.com/3d-models/17ab00cb733443a2b552a2b620a68087), Tidominer
+- [Old Chair](https://sketchfab.com/3d-models/6e35f6fdf1264db4880049b802f18ea2), A18K
+- [Old Emergency Cone](https://sketchfab.com/3d-models/aa1aa9b931634e1f9086e6715676a242), Sousinho
+- [Old Piano](https://sketchfab.com/3d-models/fc9cc06615084298b4c0c0a02244f356), adLucem
+- [Old Piano](https://sketchfab.com/3d-models/8b6b1487054a4a1b9a640387f5b819c2), paraverun
+- [Old Pot](https://sketchfab.com/3d-models/c3102c6cd57c4e60abe4ce9d0c3a41d3), Batuhan13
+- [Old Shoes](https://sketchfab.com/3d-models/c100d8b9e4684e6e9be20c16c74cc257), ThePro97
+- [Old Tool Box](https://sketchfab.com/3d-models/31b3d48ddc8f4b40a4099647fa016305), Марк
+- [Old wine bottle](https://sketchfab.com/3d-models/5aa5eb5ffad8437eadf331c098d08296), SusanKing
+- [Onion](https://sketchfab.com/3d-models/1eb9bc82080f4d9a98ad696f26ab1576), rhcreations
+- [Oreo Cupcake](https://sketchfab.com/3d-models/142dc666e43045dc82e4ddbf58b0d381), Mustafa Duyar
+- [Ornate Mirror 01 4k](https://sketchfab.com/3d-models/a3ad19a9186b445b9fae07f9f36f3bce), mohamedhussien
+- [PB128 Shoe Low](https://sketchfab.com/3d-models/27abe84ed89345f39b529f09757c4de8), Makovetkyi Volodymyr
+- [PB135 Shoe Low](https://sketchfab.com/3d-models/1ed333dc22e74cf6b4aeb2c9dabd469c), Makovetkyi Volodymyr
+- [PC Mouse type-R](https://sketchfab.com/3d-models/b782768a5ec1453fb2587bd9d82aaf7e), rubykamen
+- [Papper vegetable](https://sketchfab.com/3d-models/ac7a64f0ad1c4f11b81689b7bc20c3ff), Mivinka
+- [Pastel De Canela](https://sketchfab.com/3d-models/70e86f64ebdc453d8601c1bf4814941b), andree
+- [Perrier](https://sketchfab.com/3d-models/1018cd118d4f476bb8051a121485d27b), K Wang
+- [Pie](https://sketchfab.com/3d-models/491aecb4d6e04121be9dcd9bac6e9ba9), Šimon Ustal
+- [Pill Bottle](https://sketchfab.com/3d-models/c5bfdf003ead4c4793f4e9b93a9b1b79), stfuaahil
+- [Pills](https://sketchfab.com/3d-models/429536ff8dd84e538168c17ce6e82e28), Dawndragon
+- [Pizza "BigBoss" Pancho](https://sketchfab.com/3d-models/29832125251a44939fae1a21a3288f88), ponomarovmax
+- [Planter - 3Dponics Snap & Grow Garden](https://sketchfab.com/3d-models/8caf0067136a453eb1bb6305c2faa8e7), 3Dponics
+- [Pokemon master's cap](https://sketchfab.com/3d-models/892e724659c44d6c8771252523075b54), Nick Pekarsky
+- [Polychrome Dish](https://sketchfab.com/3d-models/60a1d227b99b4399aaf80c1f3ac83860), Thomas Flynn
+- [Potato](https://sketchfab.com/3d-models/1e66110d80f049efa4f76f010417b853), Meerschaum Digital
+- [Prosciutto and cheese board](https://sketchfab.com/3d-models/5350e6ec2afa48ca864cc216fa4af76e), alban
+- [Pumpkin](https://sketchfab.com/3d-models/79f906eceb3640bf8729b903cdd47f9b), SleepyPineapple
+- [Qinghua Plate ( with cracks ) - Free Download](https://sketchfab.com/3d-models/4357b57e23a945d98bda7bd57b68fd28), Kugatsu Tsukai 3D Models Hub
+- [ROUTER](https://sketchfab.com/3d-models/0f07b43af2ec4d60ad94115da8d21c42), ReZuS
+- [Realistic 3D Apple](https://sketchfab.com/3d-models/60f8a7e073e4497dbf638b51f101cb43), Grand Dog Studio
+- [Replicate 3D Model Of Prada Bag](https://sketchfab.com/3d-models/d7673a8f70a940cc8647affdfdc53049), Sadia M
+- [Retro Polaroid Camera](https://sketchfab.com/3d-models/89e655a7ef994d5c8360766d59b5921f), Jackmcm
+- [Rivotril Tablets](https://sketchfab.com/3d-models/cc9d3e0368124bf8a339d4f1fc85743f), CohiTrippy
+- [Rucksack](https://sketchfab.com/3d-models/ba8cd12090ce40ca8a649cf6d8cf8096), sudreyskr
+- [Rusty Bicycle](https://sketchfab.com/3d-models/08d23d386ea54399bf56e5f01a392674), Piotr "Pjot" Dyderski
+- [Rusty Gold Ring.](https://sketchfab.com/3d-models/106241c92afa4f769545877dd35bfce2), Sam
+- [SARAWAK BEADS NECKLACE - DIONE](https://sketchfab.com/3d-models/76bb1e24829047c096e63f3322b2bacc), eeelabvisual
+- [SHAMPOO GRANDES HEROES](https://sketchfab.com/3d-models/d2153a9ed0d64c15911db2f53f1772bc), etiquetas
+- [Salmon and brussel sprouts](https://sketchfab.com/3d-models/dcefb9b908ec4ba6a4e74d5fb14989fa), alban
+- [Sandal (1)](https://sketchfab.com/3d-models/236d43744d2e42db923b0dbd7ee0e911), Emm (Scenario)
+- [Sausage](https://sketchfab.com/3d-models/8324040378854f79b15f39259404261b), Duznot
+- [Saxophon](https://sketchfab.com/3d-models/221449dda3b54ec481584509a9e12863), Floras_alt
+- [Segozancia Sp Male Crab - RapidCompact](https://sketchfab.com/3d-models/fdebdabc9fa24f518d19d1240ccba7a0), Thomas Flynn
+- [Shang-chi Rings](https://sketchfab.com/3d-models/46d74a922b4f451eb0efbc3f44439b4d), David06
+- [Shoe](https://sketchfab.com/3d-models/9fa225175a80485f9cef7b8b85d3a961), adityajaiswal9968
+- [Shopping Trolley](https://sketchfab.com/3d-models/5770a906c5004041b65604126e71b620), MehraN
+- [Simon Phone (Cry of Fear Fan Art)](https://sketchfab.com/3d-models/efb3ef63a12c4b16b5ac0f66bbdf705d), Lucas Lauer Gallo
+- [Simple Potted plant](https://sketchfab.com/3d-models/68b2ec30fdbf4780a12aa7333a9e5188), Blender3D
+- [Simple Toilet Paper 2.0](https://sketchfab.com/3d-models/448e57880fa744e19e18604e42d64cf3), Blender3D
+- [Skirt 10](https://sketchfab.com/3d-models/562dc0dc5cfe4b54a9db01f6d7092817), neutralize
+- [Sneaker Scan Adidas](https://sketchfab.com/3d-models/bfce6e6485744250b75615b3d97c88dc), ruda5
+- [Soda Can](https://sketchfab.com/3d-models/c3cc5a3e1b5f47cbaf841aee7125b759), JasperTobias
+- [Soda Can](https://sketchfab.com/3d-models/1b63dd4832144e89955ecf2f70e8af4b), junhyde
+- [Sound system](https://sketchfab.com/3d-models/725273fbdde54a1babaf6ce1c95b96b4), yryabchenko
+- [Speakers Low Poly](https://sketchfab.com/3d-models/b2e3d6ecef4e40d994066416c395bf0a), Condo
+- [Steinburg lata (Can)](https://sketchfab.com/3d-models/6a48d848235f4dc5bec22d22e25080e4), Maru
+- [Stylized Sushi](https://sketchfab.com/3d-models/8d94e455f2d740c7b4e29db1fbaf874a), Joseph Casetta
+- [Sunflower](https://sketchfab.com/3d-models/3a9514b8df044abe809432201b8f1c6e), zvanstone
+- [Sunglasses](https://sketchfab.com/3d-models/57185ae95254443c937b69de5c22af97), martn00
+- [T+shirts](https://sketchfab.com/3d-models/766be84457bd4b50a04c1d7442444baf), NeoQueer
+- [Tan Woman's Coat](https://sketchfab.com/3d-models/e31287fefdfb444aaae36ce68fa5ce16), nicoletabb
+- [Tarro Mermelada Fresa](https://sketchfab.com/3d-models/fba26df1cd3d437e89902181641b8d1f), Dulce Sabana
+- [Tea Cup](https://sketchfab.com/3d-models/edbb7502a3f54d638f7b66aaf3716b80), rebk96
+- [Teatime_orange](https://sketchfab.com/3d-models/fd47e62e36d74e8580616d60d935a99b), NiklasG
+- [Teddy bear](https://sketchfab.com/3d-models/0e6356a258d3439b8362644bc0dec88b), Violet-Boom & NomnomKing
+- [Telephone](https://sketchfab.com/3d-models/7aeae41398f34c4fa5de50c2e6276b11), 3D Share
+- [The wheel of the old BMW](https://sketchfab.com/3d-models/14133736e62949d0b1da06ca15aa1506), hillock67
+- [Tomato](https://sketchfab.com/3d-models/a64e1ac7f8c44821bbc365f0581d95b2), rhcreations
+- [Turtle Neck and PeaCoat](https://sketchfab.com/3d-models/83d077705836402eb86e713d3396f9be), Shaquille Horton-Mcglaston
+- [Twin Peaks Ring](https://sketchfab.com/3d-models/d4db11e69036480a9847bb62d80ab2ae), giuseppe sonetti
+- [Ugly lye croissant with sesame seeds](https://sketchfab.com/3d-models/fda2d273f8a1435a96aa7cd1974fdc16), svnfbgr
+- [Vase](https://sketchfab.com/3d-models/e7caba92073d4adba3477c21aa25e91f), crowempires
+- [Vaso Vintage PROP](https://sketchfab.com/3d-models/42ab0a962b964b9cb42e54cfee8ea443), Vituzao
+- [Very Simple Sausage (VSS)](https://sketchfab.com/3d-models/dbb854e7c6b840d78ac4b2db81937789), IGNOT
+- [Vintage TV Free](https://sketchfab.com/3d-models/ed92cac6b8d64ea48ea4f91ce9bf350b), donnichols
+- [Violin](https://sketchfab.com/3d-models/06f60e7f2ccb48d1a6dbf15fbb1cebfb), RafalTlalka
+- [Violin](https://sketchfab.com/3d-models/0162dea1b1044cd281c57af5e5fc2046), Voldepreuss
+- [Washing Machine](https://sketchfab.com/3d-models/67549616d13246cfb1a540f9d6969078), Francesco Coldesina
+- [Washing Machine](https://sketchfab.com/3d-models/4949ac257c7848c7a6c9149218ecfaae), sixpence
+- [Washing Machine Whirpool](https://sketchfab.com/3d-models/0e0f28026fec40da8c0f1dfd7a8dd45f), Francesco Coldesina
+- [Watering Can!](https://sketchfab.com/3d-models/fe9879c5e6884adbb111b7e7dd88df7d), siapap
+- [Watermelon](https://sketchfab.com/3d-models/5a0ae2276ac845c9a93b240c076aae19), STUDIO DUCKBILL
+- [Wine Bottle](https://sketchfab.com/3d-models/fb8ba6812b6847f8b7f26dc319c07f93), Even Haaland
+- [Wine Glass](https://sketchfab.com/3d-models/be365d4a32184764abc4634c1280e6da), Simon T Griffiths
+- [Wooden Barrel](https://sketchfab.com/3d-models/47c3d65091b04ed797dbe34c9bc4d820), dimitryzub
+- [Wooden Chair](https://sketchfab.com/3d-models/85e1abf52baa462a8934b6760a772763), Ferot
+- [Worn Vagabond women Leather Boot](https://sketchfab.com/3d-models/a77f8c86090042c1973db829e3fb8b1e), Lassi Kaukonen
+- [beef stew](https://sketchfab.com/3d-models/2bd76952a7a24ca7ac7bd5d7940de959), GoldGryphon
+- [black dress](https://sketchfab.com/3d-models/6fcc25c69a754ab09ab08d75cce06279), ZahraAmini
+- [cash register (by Numiteg)](https://sketchfab.com/3d-models/93e2d04acb5541e1a12a181f8b1addc4), numiteg
+- [colgate toothpaste tube](https://sketchfab.com/3d-models/3a77c506eaea4e08a10f1d288d2ce45d), Starkster
+- [cookie](https://sketchfab.com/3d-models/1bbcdb1d6dd34bfe8c9176ccfb7d5c3c), 시워니
+- [extern project met plafond](https://sketchfab.com/3d-models/ee3d603485514669b81a39515e59a036), raph1000
+- [flower](https://sketchfab.com/3d-models/0fa50cf622f44f2ba59eff6c11cb8fbd), tojamerlin
+- [glass bottle](https://sketchfab.com/3d-models/0d0d1c59b0474d2ea92ce2e172c9f56a), gbraithwaite
+- [hand watch  (FREE MODEL)](https://sketchfab.com/3d-models/e3a78e329e7d4050a1c9d1c0bd19e47f), javadbayat
+- [kimono](https://sketchfab.com/3d-models/b430ef733f7b4052aff820ea7864c66d), adityajaiswal9968
+- [laptop](https://sketchfab.com/3d-models/c76723abab6e4e2696bf7e3e1a27e861), malikalberto
+- [lenovo](https://sketchfab.com/3d-models/565aea3028e54b4883e89577c971a43c), elyas_baloch
+- [motorola razr cell phone](https://sketchfab.com/3d-models/15c2adf9af7a46fd8eb059ff053bec6a), berylvanness
+- [old nokia phone low poly](https://sketchfab.com/3d-models/a022864ae7b642a39469652c3eda2b9a), KI NG
+- [old_leather_armchair](https://sketchfab.com/3d-models/ae47fb3d061045569f1089aaabd840ca), VoGAn
+- [rim 557 - public domain](https://sketchfab.com/3d-models/4049f82b509a4adc8234529723255564), Unity Fan youtube channel
+- [rose flower](https://sketchfab.com/3d-models/65df7c2d34ca47d4ae0c0e2b91850ee7), Makovetkyi Volodymyr
+- [salmon Fish](https://sketchfab.com/3d-models/b8778f50bdc74902b1aff81dc60df10f), patroo
+- [short dress](https://sketchfab.com/3d-models/04c27525c52748b8a0dead78a14e2f58), Hadimhmd
+- [strawberry basket](https://sketchfab.com/3d-models/1bc5925b6a9c46bdb979a62c93cffbfc), Yana8601
+- [teddy bear](https://sketchfab.com/3d-models/1b99b250bced4666b709b6d911f1f152), andree
+- [truck tire v2](https://sketchfab.com/3d-models/92ff65712c62408dbe8406fb5c8908d1), imaginarium
+- [Пакет молока "Савушкин продукт"](https://sketchfab.com/3d-models/43b88b2c6fa6462aa4c9d2d3c5e062a0), Yury Misiyuk
