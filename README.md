@@ -6,9 +6,9 @@ Un open world ironico ambientato a **Valeggio sul Mincio**: la piazza, i negozi 
 
 Si gioca da soli con la storia o insieme agli amici in rete, su **PC, Mac, iPhone e Android**.
 
-https://github.com/user-attachments/assets/f67a1211-ba84-4b52-9a58-006f5c9c901d
+https://github.com/user-attachments/assets/37b9a954-e1fe-4a4a-b743-7829f580089d
 
-[Trailer in alta qualità (1080p)](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/download/v1.3/trailer.mp4)
+[Trailer in alta qualità (1080p)](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/download/v1.4/trailer.mp4)
 
 > Umorismo per adulti: ci sono linguaggio volgare, violenza e droghe, sempre in chiave di parodia.
 
@@ -100,6 +100,7 @@ La versione più grossa finora: raccoglie tutto quello che è cambiato dalla ser
 **Telefono**
 - **Cellulare** con contatti, messaggi, fotocamera con selfie, meteo, mappa e **Brotify** per ascoltare la musica.
 - Quando guidi col touch si sposta in alto a destra e lascia liberi i comandi.
+- Col touch ogni app ha la **freccia per tornare indietro**.
 - Tolta la musica in loop durante il gioco: resta quella del menu.
 
 **Grafica**
@@ -111,6 +112,7 @@ La versione più grossa finora: raccoglie tutto quello che è cambiato dalla ser
 **Interfaccia e comandi**
 - **Interfaccia rifatta da capo**: più pulita, con vita, nicotina e stamina sempre in vista.
 - I tasti a schermo **cambiano da soli** fra tastiera, controller e touch.
+- Sul telefono i tasti **restano sempre a schermo**, levetta e pugno compresi, e si leggono meglio.
 - Menu usabili del tutto col controller, con la vibrazione.
 - Su telefono i pulsanti compaiono solo quando servono e restano fuori da notch e barra in basso.
 - Mappa più chiara: l'elenco dei posti parte dal più vicino.
