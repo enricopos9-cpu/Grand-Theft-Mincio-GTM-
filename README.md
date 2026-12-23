@@ -22,10 +22,13 @@ https://github.com/user-attachments/assets/f67a1211-ba84-4b52-9a58-006f5c9c901d
 ## Cosa si fa
 
 - **Storia.** Vesti i panni di Tecchio: si parte comprando uno svapo al tabacchi e si finisce tra boss fight, rapine, il Vault 27, Borghetto e la villa del Conte, con cutscene e dialoghi.
-- **Due zone.** Piazza Carlo Alberto con le sue vie, e la Zona Italmark. Le case arrivano dai dati reali di OpenStreetMap.
-- **Negozi in cui si entra.** Bar, tabaccherie, kebab, tortellini, gelateria, armeria, officina, chiesa, concessionarie e casa tua.
-- **Veicoli.** Nove auto con interni in prima persona, moto, bici e monopattini. Si comprano o si rubano.
-- **Un paese vivo.** Passanti, traffico, forze dell'ordine, giorno e notte.
+- **Tutta Valeggio in scala 1:1.** Centro, Borghetto, Ponte Visconteo, Castello, campagna e Mincio, in una mappa sola fatta coi dati reali di OpenStreetMap e della Regione Veneto.
+- **Negozi in cui si entra.** Oltre 40, dove stanno davvero in paese: bar, ristoranti, pastifici, supermercati, armeria, officina, showroom, chiesa e casa tua.
+- **Veicoli.** Nove auto con interni in prima persona, moto, bici e monopattini, con guida e derapate fisiche. Si comprano o si rubano.
+- **Ricercato a tortellini.** Da 1 a 5: pattuglie, speronamenti e posti di blocco.
+- **Pesca.** Otto specie nel Mincio, negozio di attrezzatura e diario dei primati.
+- **Cellulare.** Messaggi, fotocamera, musica, meteo e mappa.
+- **Un paese vivo.** Passanti, traffico, forze dell'ordine, giorno e notte, pioggia e nebbia.
 - **Combattimento.** Pistola, fucile, pompa, coltello e pugni, con personaggi che reagiscono al punto in cui vengono colpiti.
 - **Mappa con GPS.** Metti un segnalino e segui la strada; i nemici sono pallini rossi.
 - **Online con gli amici.** Stesso mondo per tutti, lavori in coop dal telefono, chat e passeggeri in auto.
@@ -56,14 +59,86 @@ https://github.com/user-attachments/assets/f67a1211-ba84-4b52-9a58-006f5c9c901d
 | Salire e scendere dai veicoli | E | Y |
 | Prima o terza persona | V | View |
 | Ruota delle armi | Tab | LB |
-| Mappa | M | Croce su |
+| Cellulare | Freccia su | Croce su |
+| Mappa | M | Dal cellulare |
+| Freno a mano (derapata) | Spazio | RB |
 | Usare l'oggetto in mano | F | LT |
 | Sparare / mirare | Clic sinistro / destro | RT / LT |
-| Telefono / chat (online) | J / T | Croce su, poi X / Croce giù |
+| Lavori in coop / chat (online) | J / T | Mappa del cellulare, poi X / Croce giù |
 
 Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre toccando la minimappa. L'elenco completo è nel gioco, in Impostazioni.
 
+## Prossimo aggiornamento
+
+In lavorazione, senza data:
+
+- **Armi personalizzabili** con gli accessori (mirini, silenziatori, caricatori, impugnature…), in stile Call of Duty.
+- **Auto personalizzabili.**
+- **Nuove missioni.**
+
 ## Aggiornamenti
+
+### 23 dicembre 2026 · versione 1.4
+La versione più grossa finora: raccoglie tutto quello che è cambiato dalla sera del 21.
+
+**Negozi e luoghi**
+- **Italmark rifatto come quello vero**, fuori e dentro: torri di mattoncini, insegna, bancomat, pensilina, corsie con i prodotti, casse, frigo, frutta e verdura.
+- **43 negozi messi dove stanno davvero in paese**, ognuno con un nome parodia, un interno diverso e la merce esposta: bar, ristoranti, pastifici, supermercati, macelleria, pescheria, fiorista, farmacia, banche, gommisti…
+- **Due showroom nuovi** per auto e moto, con porte scorrevoli e pedana che gira.
+
+**Pesca**
+- **Si pesca nel Mincio.** Lancio, ferrata, mulinello, frizione e profondità dell'esca, con la canna che si piega davvero.
+- Otto specie: carpa, cavedano, luccio, persico reale, persico sole, persico trota, siluro e trota fario. Il pesce lo prendi in mano a grandezza vera e scegli se tenerlo o liberarlo.
+- Negozio **Caccia e Pesca** con canne, mulinelli, fili, ami, galleggianti ed esche, più il diario dei primati.
+- Missione secondaria **"La punta"**, che ti insegna a pescare.
+
+**Polizia e guida**
+- **Ricercato a tortellini**, da 1 a 5: Polizia Locale, Carabinieri, speronamenti e posti di blocco. Serve un testimone, e ti nascondi in casa o in officina.
+- Volanti con livrea e sirena.
+- **Guida rifatta con le derapate**: freno a mano, fumo, segni per terra e stridio. L'aderenza cambia fra asfalto, pavé, erba, sterrato e ghiaia.
+
+**Telefono**
+- **Cellulare** con contatti, messaggi, fotocamera con selfie, meteo, mappa e **Brotify** per ascoltare la musica.
+- Quando guidi col touch si sposta in alto a destra e lascia liberi i comandi.
+- Tolta la musica in loop durante il gioco: resta quella del menu.
+
+**Grafica**
+- Due livelli nuovi, **Extra** e **Ultra**, e tutte le voci si regolano dal menu.
+- Colori più vivi, **cielo realistico** che segue l'ora, con stelle e luna di notte.
+- **Meteo**: ogni tanto piove o scende la nebbia.
+- Lampioni con luce calda e **riflessi della città** su armi, auto e parti in metallo.
+
+**Interfaccia e comandi**
+- **Interfaccia rifatta da capo**: più pulita, con vita, nicotina e stamina sempre in vista.
+- I tasti a schermo **cambiano da soli** fra tastiera, controller e touch.
+- Menu usabili del tutto col controller, con la vibrazione.
+- Su telefono i pulsanti compaiono solo quando servono e restano fuori da notch e barra in basso.
+- Mappa più chiara: l'elenco dei posti parte dal più vicino.
+- Le frecce ora servono al telefono: si cammina solo con WASD.
+
+**Personaggi**
+- Mani che non entrano più nel corpo, dita rilassate a riposo, mira in terza persona sistemata.
+- Corretti fumo e armi in mano a passanti, amici e giocatori online.
+
+**Online**
+- **L'ora del giorno è uguale per tutti**, e se qualcuno dorme cambia per tutti.
+- Volanti, canna da pesca e pesci presi si vedono anche dagli amici.
+
+**Piccole correzioni**
+- La cassa di Mario Droga si sente solo da vicino, non più in tutto il paese.
+- Tolte le ondine per terra quando piove.
+- Pareti e angoli interni dell'Italmark senza fessure.
+
+### 22 dicembre 2026
+- **Tutta Valeggio in una mappa sola, in scala 1:1.** Sparita la vecchia Zona Italmark separata: ora si va ovunque senza cambiare zona. Case, vie, parcheggi, scuole, impianti sportivi e supermercati sono dove stanno davvero.
+- **Borghetto, il Ponte Visconteo e il Castello** rifatti sul modello di quelli veri, coi mulini che girano e il rumore dell'acqua.
+- **Il Mincio** con acqua nuova e pesci che nuotano controcorrente.
+- **Campagna vera**: mais, grano, vigneti e frutteti nei campi giusti, con migliaia di alberi.
+- **Strade ridisegnate**: rotonde, marciapiedi, strisce, segnaletica italiana, sottopassi.
+- Due missioni nuove dopo Track: **"Riprendiamoci Valeggio"**, con tre covi da liberare, e **"Il carico"**.
+- **Personaggi rifatti**: corpi e vestiti realistici, capelli nuovi, ognuno vestito in modo diverso.
+- **Animazioni riprese da persone vere** per camminare e correre. Le mani ora afferrano davvero porte, oggetti, cibo e armi.
+- Le campane suonano le ore.
 
 ### 21 dicembre 2026 · [versione 1.3](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.3)
 - **Prima versione per Mac.**
@@ -138,7 +213,14 @@ Fatto con Unity 6. Mappa basata su dati © OpenStreetMap contributors (ODbL).
 - **Moto** (poly.pizza): Jasmine Roberts, Thomas Saint Pierre, jeremy, Poly by Google, CC BY 3.0, modificate.
 - **Foto usate come texture:** Dguendel (Wikimedia Commons), CC BY 3.0, modificate.
 - **Foto del castello nel menu:** Zavijavah (Wikimedia Commons), CC BY-SA 3.0.
-- **Mobili:** Quaternius, CC0. **Suoni delle armi:** The Free Firearm Sound Library e altri da OpenGameArt, CC0.
-- **Carattere:** Roboto, Apache 2.0.
+- **Vestiti** (CC BY 4.0, Sketchfab, modificati): pokoponmaru, artemlevandovskiy24, alban, BeauMoore, neutralize; altri da MakeHuman (CC BY / CC0).
+- **Movimenti:** 100STYLE di Ian Mason (CC BY 4.0, modificati) e CMU Motion Capture (mocap.cs.cmu.edu, NSF EIA-0196217).
+- **Pesca** (CC BY 4.0, Sketchfab, modificati): jo.bergg, Zverev, xeofox, usp05, Sebastian.Hamish, masterdef; pesci Khronos (CC0).
+- **Mappa, campi e alberi:** Regione del Veneto (IODL 2.0), Agenzia delle Entrate (CC BY 4.0), ambientCG e Poly Haven (CC0). Cielo notturno: NASA Scientific Visualization Studio.
+- **Giardini** (CC BY 4.0, Sketchfab, modificati): Aurélien Martel, Sam_Wolfram, Yacob, rodestrela, k3v1nc0, Alkan Gözar, duckSPLASH, newArteest, Que3D.
+- **Merce dei negozi:** 254 modelli di autori diversi (Sketchfab), CC BY 4.0, modificati: [elenco completo](CREDITI.md).
+- **Icona del tortellino:** foto di Massimo Telò (Wikimedia Commons), CC BY-SA 3.0, ritagliata.
+- **Mobili:** Quaternius, CC0. **Suoni:** The Free Firearm Sound Library, OpenGameArt e Freesound, CC0.
+- **Carattere:** Inter, SIL Open Font License 1.1.
 
 Progetto amatoriale tra amici, non collegato a Rockstar Games né ai negozi citati.
