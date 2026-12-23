@@ -78,7 +78,7 @@ In lavorazione, senza data:
 
 ## Aggiornamenti
 
-### 23 dicembre 2026 · versione 1.4
+### 23 dicembre 2026 · [versione 1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4)
 La versione più grossa finora: raccoglie tutto quello che è cambiato dalla sera del 21.
 
 **Negozi e luoghi**
