@@ -79,7 +79,7 @@ In lavorazione, senza data:
 ## Aggiornamenti
 
 ### 27 dicembre 2026 · [versione 1.5.1](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5.1)
-Per ora solo **iPhone**: Windows arriva tra poco, intanto c'è la [1.5](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5). Mac e Android restano alla [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4).
+Per **Windows** e **iPhone**. Mac e Android restano alla [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4).
 
 **Nuova missione secondaria: "La J di Topo"**
 - **Arriva Topo**: vai al parco Ichenhausen, siediti sulla panchina e goditi il suo arrivo in moto "senza mani".
