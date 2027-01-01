@@ -79,11 +79,12 @@ In lavorazione, senza data:
 ## Aggiornamenti
 
 ### 1 gennaio 2027 · [versione 1.5.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5.2)
-Per **iPhone**; Windows arriva a breve, intanto c'è la [1.5.1](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5.1). Mac e Android restano alla [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4).
+Per **Windows** e **iPhone**. Mac e Android restano alla [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4).
 
 **Corretto**
 - **iPhone: il mondo si vede di nuovo.** Nella 1.5.1 comparivano solo il cielo e le scritte.
 - **Tecchio ha i vestiti nuovi anche nella storia**, non solo online.
+- **Respawn online**: il tasto per tornare in gioco dopo la morte adesso risponde subito, anche su iPhone.
 - **La scena di Mario Droga**: una pianta copriva l'inquadratura.
 - Il gioco occupa meno memoria.
 
