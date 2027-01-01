@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/37b9a954-e1fe-4a4a-b743-7829f580089d
 |---|---|
 | **Windows** | Scarica lo zip, estrai tutta la cartella e apri `GrandTheftMincio.exe`. |
 | **Mac** | Per ora c'è la [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4). Scarica lo zip per Mac, estrai e trascina `GrandTheftMincio` in Applicazioni. La prima volta: tasto destro sull'app → **Apri**. Se dice che è danneggiata o non si apre, apri il Terminale e incolla `xattr -cr /Applications/GrandTheftMincio.app && codesign --force --deep -s - /Applications/GrandTheftMincio.app`. Va su Mac Intel e Apple Silicon, macOS 12 o più. |
-| **iPhone** (iOS 15 o più) | Installa il file `.ipa` con Sideloadly. Con un Apple ID gratuito va reinstallato ogni 7 giorni. |
+| **iPhone** (iOS 15 o più) | Per ora c'è la [1.5.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5.2). Installa il file `.ipa` con Sideloadly. Con un Apple ID gratuito va reinstallato ogni 7 giorni. |
 | **Android** | Per ora c'è la [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4). Scarica il file `.apk` e aprilo dal telefono. |
 
 ### Giocare online
@@ -72,11 +72,33 @@ Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre tocc
 
 In lavorazione, senza data:
 
-- **Armi personalizzabili** con gli accessori (mirini, silenziatori, caricatori, impugnature…), in stile Call of Duty.
 - **Auto personalizzabili.**
-- **Nuove missioni.**
 
 ## Aggiornamenti
+
+### 2 gennaio 2027 · [versione 1.6](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.6)
+**I colpi di Gianelli (online)**
+- Missioni in squadra da 1 a 6 giocatori: chiami **Gianelli** dal telefono, apri la lobby e gli amici entrano.
+- Tre colpi lunghi, divisi a settori: **La Festa del Nodo d'Amore**, **Il furgone dei valori** e **Il tesoro dello Scaligero**. Ponte Visconteo, castello, Borghetto, inseguimenti, trapano, assedi e polizia.
+- Scene del piano e della spartizione con i vostri personaggi, tre difficoltà, vite di squadra, premio in più se non muore nessuno.
+- La prima volta online ti scrive lui e ti spiega come funziona.
+
+**Armi**
+- 13 armi nuove e animazioni migliori.
+- Accessori da montare: mirini, silenziatori, caricatori, impugnature e altro, circa 50 pezzi.
+- Le due armerie sono molto più grandi, una ha il poligono.
+- Sangue e ferite rifatti: molto più violento.
+
+**Mondo**
+- Polizia più furba: si mette al riparo, ti circonda, ti cerca dove ti ha visto l'ultima volta e può arrestarti.
+- Gente in tutto il paese, non solo in centro.
+- Le auto si ammaccano, prendono fuoco ed esplodono.
+- Meno scatti quando si spara.
+
+**Da sapere**
+- Solo per **Windows**. iPhone resta alla [1.5.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5.2), Mac e Android alla [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4).
+- **Online la 1.6 gioca solo con la 1.6**: aggiornate tutti.
+- Estrai tutta la cartella prima di aprire GrandTheftMincio.exe.
 
 ### 1 gennaio 2027 · [versione 1.5.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5.2)
 Per **Windows** e **iPhone**. Mac e Android restano alla [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4).
