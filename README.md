@@ -37,9 +37,9 @@ https://github.com/user-attachments/assets/37b9a954-e1fe-4a4a-b743-7829f580089d
 
 | Dove | Come |
 |---|---|
-| **Windows** | Scarica lo zip, estrai tutta la cartella e apri `GrandTheftMincio.exe`. |
+| **Windows** | Per ora c'è la [1.6](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.6). Scarica lo zip, estrai tutta la cartella e apri `GrandTheftMincio.exe`. |
 | **Mac** | Per ora c'è la [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4). Scarica lo zip per Mac, estrai e trascina `GrandTheftMincio` in Applicazioni. La prima volta: tasto destro sull'app → **Apri**. Se dice che è danneggiata o non si apre, apri il Terminale e incolla `xattr -cr /Applications/GrandTheftMincio.app && codesign --force --deep -s - /Applications/GrandTheftMincio.app`. Va su Mac Intel e Apple Silicon, macOS 12 o più. |
-| **iPhone** (iOS 15 o più) | Per ora c'è la [1.5.2](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.5.2). Installa il file `.ipa` con Sideloadly. Con un Apple ID gratuito va reinstallato ogni 7 giorni. |
+| **iPhone** (iOS 15 o più) | Installa il file `.ipa` con Sideloadly. Con un Apple ID gratuito va reinstallato ogni 7 giorni. |
 | **Android** | Per ora c'è la [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4). Scarica il file `.apk` e aprilo dal telefono. |
 
 ### Giocare online
@@ -68,13 +68,35 @@ https://github.com/user-attachments/assets/37b9a954-e1fe-4a4a-b743-7829f580089d
 
 Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre toccando la minimappa. L'elenco completo è nel gioco, in Impostazioni.
 
-## Prossimo aggiornamento
-
-In lavorazione, senza data:
-
-- **Auto personalizzabili.**
-
 ## Aggiornamenti
+
+### 2 gennaio 2027 · [versione 1.7](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.7)
+**Officina e auto**
+- **Auto personalizzabili**: motore, assetto, freni, cerchi, vernici, alettoni, neon, vetri, clacson, targa e nitro. Ogni pezzo si vede e si sente.
+- **Officina Vittorio**: un'officina nuova in paese, con lui dentro. Ti fa il 20% di sconto e mette in regola le auto che non sono proprio tue.
+- **Garage**: più auto e moto, le fai portare dove sei dal telefono.
+- **Suoni dei motori veri**, diversi per ogni auto, con giri, cambiate e scoppi in rilascio.
+
+**Attività**
+- **Compra i locali** di Valeggio: incassi, rifornimenti e assalti da difendere, tutto dal telefono.
+
+**Online**
+- **Il colpo finale di Gianelli**: tre preparazioni, ruoli diversi, il caveau della banca e la fuga. Da 1 a 6 giocatori.
+- **Moto d'acqua** sul Mincio.
+- Gli amici vedono e sentono nitro, clacson ed elaborazioni della tua auto.
+- Corretti i colpi che ferivano il giocatore sbagliato e altri errori della 1.6.
+
+**Storia**
+- Nuova missione secondaria: **La Yart**.
+- Nuovo personaggio, anche online: **Vittorio**.
+
+**Armi e scene**
+- Finiture delle armi rifatte, accessori agganciati meglio.
+- Le braccia non tremano più quando un personaggio fuma o sta seduto.
+
+**Da sapere**
+- Per ora c'è l'**iPhone** (iOS 15 o più): installa il file `.ipa` con Sideloadly. Windows e Android arrivano appena pronti, nella stessa pagina.
+- **Online la 1.7 gioca solo con la 1.7.** Se la versione non è la stessa adesso il gioco ve lo dice.
 
 ### 2 gennaio 2027 · [versione 1.6](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.6)
 **I colpi di Gianelli (online)**
