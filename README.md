@@ -37,10 +37,10 @@ https://github.com/user-attachments/assets/37b9a954-e1fe-4a4a-b743-7829f580089d
 
 | Dove | Come |
 |---|---|
-| **Windows** | Per ora c'è la [1.6](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.6). Scarica lo zip, estrai tutta la cartella e apri `GrandTheftMincio.exe`. |
+| **Windows** | Scarica lo zip, estrai tutta la cartella e apri `GrandTheftMincio.exe`. |
 | **Mac** | Per ora c'è la [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4). Scarica lo zip per Mac, estrai e trascina `GrandTheftMincio` in Applicazioni. La prima volta: tasto destro sull'app → **Apri**. Se dice che è danneggiata o non si apre, apri il Terminale e incolla `xattr -cr /Applications/GrandTheftMincio.app && codesign --force --deep -s - /Applications/GrandTheftMincio.app`. Va su Mac Intel e Apple Silicon, macOS 12 o più. |
 | **iPhone** (iOS 15 o più) | Installa il file `.ipa` con Sideloadly. Con un Apple ID gratuito va reinstallato ogni 7 giorni. |
-| **Android** | Per ora c'è la [1.4](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.4). Scarica il file `.apk` e aprilo dal telefono. |
+| **Android** (8 o più) | Scarica il file `.apk` e aprilo dal telefono. |
 
 ### Giocare online
 
@@ -95,7 +95,8 @@ Su telefono i pulsanti compaiono a schermo quando servono; la mappa si apre tocc
 - Le braccia non tremano più quando un personaggio fuma o sta seduto.
 
 **Da sapere**
-- Per ora c'è l'**iPhone** (iOS 15 o più): installa il file `.ipa` con Sideloadly. Windows e Android arrivano appena pronti, nella stessa pagina.
+- **iPhone** (iOS 15 o più): installa il file `.ipa` con Sideloadly. **Windows**: estrai tutta la cartella dello zip e apri `GrandTheftMincio.exe`. **Android** (8 o più, a 64 bit): apri il file `.apk` sul telefono e consenti l'installazione.
+- La versione Android è stata rifatta (shader, memoria, grafica leggera), ma **non è ancora stata provata su un telefono vero**: se qualcosa non va, scrivetelo.
 - **Online la 1.7 gioca solo con la 1.7.** Se la versione non è la stessa adesso il gioco ve lo dice.
 
 ### 2 gennaio 2027 · [versione 1.6](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/tag/v1.6)
