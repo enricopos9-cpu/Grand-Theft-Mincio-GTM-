@@ -6,9 +6,9 @@ Un open world ironico ambientato a **Valeggio sul Mincio**: la piazza, i negozi 
 
 Si gioca da soli con la storia o insieme agli amici in rete, su **PC, Mac, iPhone e Android**.
 
-https://github.com/user-attachments/assets/37b9a954-e1fe-4a4a-b743-7829f580089d
+https://github.com/user-attachments/assets/d8132328-f896-40a7-8760-782a4e158c58
 
-[Trailer in alta qualità (1080p)](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/download/v1.4/trailer.mp4)
+[Trailer in alta qualità (1080p)](https://github.com/enricopos9-cpu/Grand-Theft-Mincio-GTM-/releases/download/v1.7/trailer_1.7.mp4)
 
 > Umorismo per adulti: ci sono linguaggio volgare, violenza e droghe, sempre in chiave di parodia.
 
